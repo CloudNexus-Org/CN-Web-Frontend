@@ -53,15 +53,16 @@ describe('SmoothScroll Component', () => {
     })
   })
 
-  describe('Accessibility', () => {
-    it('should have minimum height of 100vh', () => {
+  describe('Layout', () => {
+    it('renders children without adding a layout wrapper', () => {
       const { container } = render(
         <SmoothScroll>
-          <div>Content</div>
+          <div data-testid="smooth-scroll-content">Content</div>
         </SmoothScroll>,
       )
-      const wrapper = container.querySelector('div')
-      expect(wrapper).toHaveStyle({ minHeight: '100vh' })
+      expect(container.firstElementChild).toBe(
+        screen.getByTestId('smooth-scroll-content'),
+      )
     })
   })
 

@@ -5,6 +5,7 @@ export { TechStackSection } from "./tech-stack-section";
 export { WhyChooseSection } from "./why-choose-section";
 export { WhyNeedSection } from "./why-need-section";
 export { CTASection } from "./cta-section";
+export { default as Merchandise } from "./merchandise";
 export type {
   ServiceOffering,
   ProcessStep,

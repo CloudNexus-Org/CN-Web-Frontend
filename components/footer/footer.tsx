@@ -56,6 +56,7 @@ const FOOTER_LINKS = {
     { href: "/company/life-at-cloud-nexus", label: "Life @ CloudNexus" },
     { href: "/company/team", label: "Team" },
     { href: "/company/events", label: "Events" },
+    { href: "/merchandise", label: "Merchandise" },
     { href: "#", label: "Privacy Policy" },
     { href: "#", label: "Terms of Service" },
   ],
