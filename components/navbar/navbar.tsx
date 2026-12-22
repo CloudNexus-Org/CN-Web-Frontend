@@ -95,6 +95,7 @@ const NAV_ITEMS: NavItem[] = [
       { label: "Process Methodology", href: "/company/process-methodology", description: "How we deliver projects", icon: GitBranch },
       { label: "Infrastructure", href: "/company/infrastructure", description: "Our office & workspace", icon: Server },
       { label: "Career Benefits", href: "/company/career-benefits", description: "Perks of working with us", icon: Gift },
+      { label: "Merchandise", href: "/merchandise", description: "Explore Cloud Nexus merchandise", icon: ShoppingBag },
     ],
   },
 ];
@@ -248,7 +249,7 @@ export function Navbar() {
                   <div className="absolute left-1/2 top-full pt-2 -translate-x-1/2">
                     <div
                       className={`rounded-xl border border-black/[0.08] bg-white shadow-2xl shadow-black/10 backdrop-blur-2xl dark:border-white/[0.08] dark:bg-[#0a0a0a] dark:shadow-black/60 overflow-hidden ${
-                        item.children.length > 10 ? "w-[720px]" : item.children.length > 6 ? "w-[520px]" : "w-[280px]"
+                        item.id === "company" || item.children.length > 10 ? "w-[720px]" : item.children.length > 6 ? "w-[520px]" : "w-[280px]"
                       }`}
                     >
                       {item.id === "industry" && (
@@ -274,7 +275,7 @@ export function Navbar() {
                       )}
                       <div
                         className={`p-2.5 ${
-                          item.children.length > 10
+                          item.id === "company" || item.children.length > 10
                             ? "grid grid-cols-3 gap-2"
                             : item.children.length > 6
                               ? "grid grid-cols-2 gap-2"
