@@ -8,6 +8,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const mainPages = [
     { url: `${BASE_URL}`, priority: 1.0, changeFrequency: "weekly" as const },
     { url: `${BASE_URL}/services`, priority: 0.9, changeFrequency: "weekly" as const },
+    { url: `${BASE_URL}/merchandise`, priority: 0.7, changeFrequency: "weekly" as const },
     { url: `${BASE_URL}/company`, priority: 0.8, changeFrequency: "monthly" as const },
     { url: `${BASE_URL}/industry`, priority: 0.8, changeFrequency: "monthly" as const },
     { url: `${BASE_URL}/resources`, priority: 0.7, changeFrequency: "weekly" as const },

@@ -56,6 +56,7 @@ const FOOTER_LINKS = {
     { href: "/company/life-at-cloud-nexus", label: "Life @ CloudNexus" },
     { href: "/company/team", label: "Team" },
     { href: "/company/events", label: "Events" },
+    { href: "/merchandise", label: "Merchandise" },
     { href: "#", label: "Privacy Policy" },
     { href: "#", label: "Terms of Service" },
   ],
@@ -89,7 +90,7 @@ export function Footer() {
         </span>
       </div>
 
-      <div className="relative z-10 w-full max-w-7xl mx-auto px-6 lg:px-8">
+      <div className="relative z-10 mx-auto w-full max-w-7xl px-4 lg:px-8">
         {/* Description */}
         {/* <p className="text-[13px] leading-relaxed text-neutral-400 dark:text-neutral-500 max-w-md mb-8">
           {t("footer.description")}
